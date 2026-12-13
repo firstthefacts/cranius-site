@@ -1,0 +1,20 @@
+project:
+ type: website
+ output-dir: _site
+ render:
+   - "*.qmd"
+ resources:
+   - "apps/**"
+
+website:
+  title: "Todd Young"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+
+format:
+  html:
+    theme: litera

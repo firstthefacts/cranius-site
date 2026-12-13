@@ -1,0 +1,27 @@
+---
+title: "About"
+---
+
+## Background
+
+Todd Young is a data analytics leader with experience in FinTech and payments, most recently at BILL, as well as EdTech, telecom, automotive and location technology.
+
+Earlier roles include technical marketing and business development. Todd spent a year in Hiroshima as liaison between the Ford and Mazda CIOs, and four years in Tokyo coordinating an AT&T and NTT joint development project. He has also served as CEO of two small ed-tech startups.
+
+## Education
+
+- BS in electrical engineering
+- MS in computer science, Cornell
+- MBA, UC Berkeley, with an emphasis on Japan and technology
+- Master of Information and Data Science, UC Berkeley
+
+## Current work
+
+Todd is participating in the Chicago Booth Chief AI Officer program and doing hands-on work in predictive, generative and agentic AI.
+
+Coming to the site: interactive tools for learning statistics, machine learning and AI.
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/dtoddyoung/)
+- [GitHub](https://github.com/firstthefacts)

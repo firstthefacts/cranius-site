@@ -1,0 +1,9 @@
+_site/
+.quarto/
+.DS_Store
+.Rproj.user/
+*.env
+cranius-M1-brief.md
+
+/.quarto/
+**/*.quarto_ipynb

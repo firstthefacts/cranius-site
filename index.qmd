@@ -1,0 +1,10 @@
+---
+title: "Todd Young"
+---
+
+I am a data analytics leader focused on predictive, generative and agentic AI.
+
+My work spans FinTech and payments, EdTech, telecom, automotive and location technology. This site will share writing and interactive tools for learning statistics, machine learning and AI.
+
+- [LinkedIn](https://www.linkedin.com/in/dtoddyoung/)
+- [GitHub](https://github.com/firstthefacts)
